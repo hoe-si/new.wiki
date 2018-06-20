@@ -1,4 +1,4 @@
-Es gibt nur zwei Tabellen in der Datenbank: _konto_ und _transaktion_:
+Es gibt nur zwei Tabellen in der Datenbank: _konto_ und _transaktion_:  
 folgende Spalten sind vorgesehen:
 
 ## konto:
