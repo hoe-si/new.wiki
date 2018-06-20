@@ -9,7 +9,7 @@ Anmerkungen: Die Kontonummern sind damit fünfstellig, die Pin immer vierstellig
 
 ## transaktion:
 * _tid_: Transaktions-ID, typ int, zufallsgeneriert aber primärschlüssel der Tabelle
-* _vonkto_ : durch diese Transaktion zu zu belastendes Konto (kto aus konto)
+* _vonkto_ : durch diese Transaktion zu belastendes Konto (kto aus konto)
 * _ankto_ : durch diese Transaktion begünstigtes Konto (kto aus konto)
 * _betrag_ : Überweisungsbetrag, typ: int (in Centi-Dollar)
 * _erledigt_ : boolean, true genau dann, wenn die transaktion durch den zu belastenden bestätigt wurde.
