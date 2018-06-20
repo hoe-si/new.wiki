@@ -8,7 +8,7 @@ folgende Spalten sind vorgesehen:
 Anmerkungen: Die Kontonummern sind damit fünfstellig, die Pin immer vierstellig. Das soll verwechslungen vorbeugen.
 
 ## transaktion:
-* _tid_: Transaktions-ID, typ int, zufallsgeneriert aber primärschlüssel der Tabelle
+* _tid_: Transaktions-ID, typ int, 10 Stellen, zufallsgeneriert aber primärschlüssel der Tabelle
 * _vonkto_ : durch diese Transaktion zu belastendes Konto (kto aus konto)
 * _ankto_ : durch diese Transaktion begünstigtes Konto (kto aus konto)
 * _betrag_ : Überweisungsbetrag, typ: int (in Centi-Dollar)
