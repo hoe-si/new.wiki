@@ -16,6 +16,6 @@ Anmerkungen: Die Kontonummern sind damit fünfstellig, die Pin immer vierstellig
 * _zeit_ : timestamp der **Bestätigung**, falls die transaktion bestätigt wurde, sonst der timestamp der Erstellung der noch unbestätigten Transaktion
 
 ## logfile:
-*_zeit_: Zeitpunkt der gelogten Aktion
-*_kto_: Kontonummer, für die der Login durchgeführt wurde
-*_result_: boolean- Wert, der darstellt, ob der Login gelungen ist, oder nicht
+* _zeit_: Zeitpunkt der gelogten Aktion
+* _kto_: Kontonummer, für die der Login durchgeführt wurde
+* _result_: boolean- Wert, der darstellt, ob der Login gelungen ist, oder nicht
