@@ -19,3 +19,7 @@ Anmerkungen: Die Kontonummern sind damit fünfstellig, die Pin immer vierstellig
 * _zeit_: Zeitpunkt der gelogten Aktion
 * _kto_: Kontonummer, für die der Login durchgeführt wurde
 * _erledigt_: boolean- Wert, der darstellt, ob der Login gelungen ist, oder nicht
+
+## gruppen:
+* _skto_: Schülerkonto, Primärschlüssel und int
+* _gkto_: Gruppen-Konto, int
