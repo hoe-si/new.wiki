@@ -14,3 +14,8 @@ Anmerkungen: Die Kontonummern sind damit fünfstellig, die Pin immer vierstellig
 * _betrag_ : Überweisungsbetrag, typ: int (in Centi-Dollar)
 * _erledigt_ : boolean, true genau dann, wenn die transaktion durch den zu belastenden bestätigt wurde.
 * _zeit_ : timestamp der **Bestätigung**, falls die transaktion bestätigt wurde, sonst der timestamp der Erstellung der noch unbestätigten Transaktion
+
+## logfile:
+*_zeit_: Zeitpunkt der gelogten Aktion
+*_kto_: Kontonummer, für die der Login durchgeführt wurde
+*_result_: boolean- Wert, der darstellt, ob der Login gelungen ist, oder nicht
