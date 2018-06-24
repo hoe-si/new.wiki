@@ -18,4 +18,4 @@ Anmerkungen: Die Kontonummern sind damit fünfstellig, die Pin immer vierstellig
 ## logfile:
 * _zeit_: Zeitpunkt der gelogten Aktion
 * _kto_: Kontonummer, für die der Login durchgeführt wurde
-* _result_: boolean- Wert, der darstellt, ob der Login gelungen ist, oder nicht
+* _erledigt_: boolean- Wert, der darstellt, ob der Login gelungen ist, oder nicht
